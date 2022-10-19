@@ -1,10 +1,12 @@
 This repo contains some resources to help you prep for a technical interview.
 **NB!** This only covers php for now.
 
-## Links:
+## External Links:
 
 [Top 50 PHP Interview Questions](https://www.edureka.co/blog/interview-questions/php-interview-questions/)
 
+## Internal Links:
+[50 Interview Questions](https://github.com/theoriginalvisagie/developer_technical_interview_prep/wiki#50-interview-questions)
 
 # 50 Interview Questions:
 ## Q1: What are the common uses of PHP?
@@ -47,3 +49,25 @@ What ever is entered between the \" and \" is escaped.
  - Variables can, but do not need, to be declared before assignment.
  - Variables in PHP do not have intrinsic types – a variable does not know in advance whether it will be used to store a number or a string of characters.
  - Variables used before they are assigned have default values.
+
+## Q8: What are the different types of PHP variables?
+ - **Integers** − are whole numbers, without a decimal point, like 4195.
+ - **Doubles** − are floating-point numbers, like 3.14159 or 49.1.
+ - **Booleans** − have only two possible values either true or false.
+ - **NULL** − is a special type that only has one value: NULL.
+ - **Strings** − are sequences of characters, like ‘PHP supports string operations.’
+ - **Arrays** − are named and indexed collections of other values.
+ - **Objects** − are instances of programmer-defined classes, which can package up both other kinds of values and functions that are specific to the class.
+ - **Resources** − are special variables that hold references to resources external to PHP.
+
+## Q9: What are the rules for naming a PHP variable?
+1. Variable names must begin with a letter or an underscore.
+2. A variable name can consist of numbers, letter or underscore, but cannot use special characters.
+
+## Q10: What are the rules to determine the “truth” of any value which is not already of the Boolean type?
+ - If the value is a number, it is false if exactly equal to zero and true otherwise.
+ - If the value is a string, it is false if the string is empty (has zero characters) or is the string “0”, and is true otherwise.
+ - Values of type NULL are always false.
+ - If the value is an array, it is false if it contains no other values, and it is true otherwise. For an object, containing a value means having a member variable that has been assigned a value.
+ - Valid resources are true (although some functions that return resources when they are successful will return FALSE when unsuccessful).
+ - Don’t use double as Booleans.
