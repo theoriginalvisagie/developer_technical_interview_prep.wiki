@@ -64,11 +64,11 @@ What ever is entered between the \" and \" is escaped.
 
 ## Q11: What is NULL?
 NULL is a special data type which can have only one value. A variable of data type NULL is a variable that has no value assigned to it. It can be assigned as follows:
-```
+```php
 $var = NULL;
 ```
 The special constant NULL is capitalized by convention but actually it is case insensitive. So you can also write it as:
-```
+```php
 $var = null;
 ```
 A variable that has been assigned the NULL value, consists of the following properties:
@@ -77,7 +77,7 @@ A variable that has been assigned the NULL value, consists of the following prop
 
 ## Q12: How do you define a constant in PHP?
 To define a constant you have to use ```define()``` function and to retrieve the value of a constant, you have to simply specifying its name i.e.
-```
+```php
 // Define the constant "DB_HOST".
 define("DB_HOST","localhost");
 
@@ -86,3 +86,15 @@ echo DB_HOST;
 ```
 
 If you have defined a constant, it can never be changed or undefined. There is no need to have a constant with a $. A valid constant name starts with a letter or underscore.
+
+## Q13: What is the purpose of constant() function?
+The constant() function will return the value of the constant. This is useful when you want to retrieve value of a constant, but you do not know its name, i.e., it is stored in a variable or returned by a function. For example –
+```php
+<?php 
+  define("MINSIZE", 50); 
+  echo MINSIZE; 
+
+  // same thing as the previous line
+  echo constant("MINSIZE");
+?>
+```
