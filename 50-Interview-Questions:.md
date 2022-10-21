@@ -61,3 +61,28 @@ What ever is entered between the \" and \" is escaped.
  - If the value is an array, it is false if it contains no other values, and it is true otherwise. For an object, containing a value means having a member variable that has been assigned a value.
  - Valid resources are true (although some functions that return resources when they are successful will return FALSE when unsuccessful).
  - Don’t use double as Booleans.
+
+## Q11: What is NULL?
+NULL is a special data type which can have only one value. A variable of data type NULL is a variable that has no value assigned to it. It can be assigned as follows:
+```
+$var = NULL;
+```
+The special constant NULL is capitalized by convention but actually it is case insensitive. So you can also write it as:
+```
+$var = null;
+```
+A variable that has been assigned the NULL value, consists of the following properties:
+ - It evaluates to FALSE in a Boolean context.
+ - It returns FALSE when tested with ```IsSet()``` function.
+
+## Q12: How do you define a constant in PHP?
+To define a constant you have to use ```define()``` function and to retrieve the value of a constant, you have to simply specifying its name i.e.
+```
+// Define the constant "DB_HOST".
+define("DB_HOST","localhost");
+
+//Retrieve the value.
+echo DB_HOST;
+```
+
+If you have defined a constant, it can never be changed or undefined. There is no need to have a constant with a $. A valid constant name starts with a letter or underscore.
