@@ -98,3 +98,12 @@ The constant() function will return the value of the constant. This is useful wh
   echo constant("MINSIZE");
 ?>
 ```
+
+## Q14: What are the differences between PHP constants and variables?
+
+| Constants | Variables |
+| --- | --- |
+| There is no need to write dollar ($) sign before a constant | A variable must be written with the dollar ($) sign |
+| Constants can only be defined using the define() function | Variables can be defined by simple assignment |
+| Constants may be defined and accessed anywhere without regard to variable scoping rules | In PHP, functions by default can only create and access variables within its own scope |
+| Constants cannot  be redefined or undefined | Variables can be redefined for each path individually |
