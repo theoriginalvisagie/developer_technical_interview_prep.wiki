@@ -148,3 +148,14 @@ We use the operator ‘==’ to test if two objects are **instanced** from the s
 
 ## Q21: How can PHP and JavaScript interact?
 PHP and JavaScript cannot directly interact since **PHP** is a **server side** language and **JavaScript** is a **client-side** language. However, we can exchange variables since PHP can generate JavaScript code to be executed by the browser and it is possible to pass specific variables back to PHP via the **URL**.
+
+## Q22: How can PHP and HTML interact?
+It is possible to generate HTML through PHP scripts, and it is possible to pass pieces of **information** from HTML to PHP. PHP is a server side language and HTML is a client side language so PHP executes on server side and gets its results as strings, arrays, objects and then we use them to display its values in HTML.
+
+## Q23: Name some of the popular frameworks in PHP.
+ - CakePHP
+ - CodeIgniter
+ - Yii 2
+ - Symfony
+ - Zend Framework
+ - Laravel 
