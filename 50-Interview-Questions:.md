@@ -107,3 +107,44 @@ The constant() function will return the value of the constant. This is useful wh
 | Constants can only be defined using the define() function | Variables can be defined by simple assignment |
 | Constants may be defined and accessed anywhere without regard to variable scoping rules | In PHP, functions by default can only create and access variables within its own scope |
 | Constants cannot  be redefined or undefined | Variables can be redefined for each path individually |
+
+## Q15: Name some of the constants in PHP and their purpose.
+ - ```_LINE_``` – It represents the current line number of the file.
+ - ```_FILE_``` – It represents the full path and filename of the file. If used inside an include, the name of the included file is returned.
+ - ```_FUNCTION_``` – It represents the function name.
+ - ```_CLASS_``` – It returns the class name as it was declared.
+ - ```_METHOD_``` – It represents the class method name.
+
+## Q16: What is the purpose of break and continue statement?
+**Break** – It terminates the for loop or switch statement and transfers execution to the statement immediately following the for loop or switch.
+
+**Continue** – It causes the loop to skip the remainder of its body and immediately retest its condition prior to reiterating.
+
+## Q17: What are the two most common ways to start and finish a PHP block of code?
+```php
+  <?php 
+    [ --- PHP code---- ] 
+  ?>
+```
+```php
+  <? 
+    [--- PHP code ---] 
+  ?>
+```
+
+## Q18: What is the difference between PHP4 and PHP5?
+| PHP4 | PHP5 |
+| --- | --- |
+| Constructor have same name as the Class name. | Constructors are named as _construct and Destructors as _destruct(). |
+| Everything is passed by value. | All objects are passed by references. |
+| PHP4 does not declare a class as abstract| PHP5 allows to declare a class as abstract |
+| It doesn’t have static methods and properties in a class | It allows to have static Methods and Properties in a class |
+
+## Q19:  What is the meaning of a final class and a final method?
+The **final** keyword in a method declaration indicating that the method cannot be overridden by subclasses. A **class** that is declared **final** cannot be subclassed. This is particularly useful when we are creating an immutable class like the String class. Properties cannot be declared final, only **classes** and **methods** may be declared as final.
+
+## Q20:  How can you compare objects in PHP?
+We use the operator ‘==’ to test if two objects are **instanced** from the same class and have same attributes and equal values. We can also test if two objects are referring to the same instance of the same class by the use of the identity operator ‘===’.
+
+## Q21: How can PHP and JavaScript interact?
+PHP and JavaScript cannot directly interact since **PHP** is a **server side** language and **JavaScript** is a **client-side** language. However, we can exchange variables since PHP can generate JavaScript code to be executed by the browser and it is possible to pass specific variables back to PHP via the **URL**.
